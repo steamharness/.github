@@ -1,4 +1,4 @@
-<img src="https://docs.steamharness.yuhe.space/brand/favicon.png" width="64" height="64" alt="SteamHarness 标志">
+<img src="./assets/steamharness-logo-256.png" width="64" height="64" alt="SteamHarness 标志">
 
 # SteamHarness
 
